@@ -1,0 +1,16 @@
+Package: RPromoterTools
+Title: A Collection of Tools for Acquiring Gene Promoter Sequences
+Version: 0.1.0
+Authors@R: person("You", "Name", email = "your.email@example.com", role = c("aut", "cre"))
+Description: A translation of pyPromoterTools into R. This package provides functions to parse genome files (FASTA or .sizes), 
+ extract gene information from GTF files, and calculate promoter regions (TSS, BED, FASTA) based on user-defined upstream and downstream ranges.
+License: MIT
+Encoding: UTF-8
+LazyData: true
+Roxygen: list(markdown = TRUE)
+RoxygenNote: 7.3.1
+Imports: 
+    data.table (>= 1.14.0),
+    rtracklayer (>= 1.54.0),
+    GenomicRanges (>= 1.46.1),
+    S4Vectors (>= 0.32.0)
